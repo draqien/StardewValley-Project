@@ -13,7 +13,9 @@
     --text-secondary: #857967;
     --text-light: #FFFDF7;
     --background: #F4EBD8;
-    --surface: #E7D5B5;
+    --surface: #FFFDF7;
+    --surface-secondary: #E7D5B5;
+    --border: #D6C5A7;
     --shadow: rgba(38, 61, 50, 0.15);
 }
 
@@ -174,7 +176,7 @@ ul a {
     margin: 30px auto;
     padding: 15px;
     gap: 30px;
-    background-color: var(--surface);
+    background-color: var(--surface-secondary);
     border: 5px solid var(--wood);
     border-top-left-radius: 14px;
     border-bottom-right-radius: 14px;
