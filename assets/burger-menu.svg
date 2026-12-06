@@ -1,0 +1,14 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Верхняя полоска -->
+  <path fill="#493D32" d="M4 5h24v2H4z M2 7h28v5H2z M4 12h24v2H4z"></path>
+  <path fill="#A96F45" d="M4 8h24v3H4z"></path>
+
+  <!-- Средняя полоска -->
+  <path fill="#493D32" d="M4 15h24v2H4z M2 17h28v5H2z M4 22h24v2H4z"></path>
+  <path fill="#A96F45" d="M4 18h24v3H4z"></path>
+
+  <!-- Нижняя полоска -->
+  <path fill="#493D32" d="M4 25h24v2H4z M2 27h28v3H2z"></path>
+  <path fill="#A96F45" d="M4 28h24v1H4z"></path>
+</svg>

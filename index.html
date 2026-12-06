@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stardew Valley!</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/characters.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header id="header">
+        <div class="main_logo">
+            <a href="#home">
+                <img src="assets/logo.png" alt="game logo" class="mnlogo">
+            </a>
+        </div>
+
+        <nav class="menu" id="menu">
+            <ul>
+                <a href="#home" class="nav-link active"><li>Home</li></a>
+                <a href="#characters" class="nav-link"><li>Characters</li></a>
+                <a href="#map" class="nav-link"><li>Map</li></a>
+                <a href="#credits" class="nav-link"><li>Credits</li></a>
+            </ul>
+        </nav>
+
+        <a href="https://store.steampowered.com/app/413150/Stardew_Valley/" target="_blank" rel="noopener noreferrer" class="play_button">
+           PLAY NOW
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+            <img src="./assets/burger-menu.svg" alt="burger menu" class="burger-icon">
+        </button>
+    </header>
+
+    <main>
+        <section class="main" id="home">
+            <div class="txtlogo">
+                <button class="logobtn">
+                    <img src="./assets/text-logo.png" alt="text logo">
+                </button>
+            </div>
+            <div class="main_info">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ot7uXNQskhs?si=6LIT4eQ0vbioHpnN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <div class="main_info_text">
+                    <h2>About</h2>
+                    <div class="main_text">Stardew Valley is a charming farming RPG where you leave your old life behind and move to a quiet village called Pelican Town. Restore your grandfather's old farm, grow crops, raise animals, explore mysterious caves, and get to know the local villagers. Build friendships, discover secrets, and create a life of your own. In Stardew Valley, every day brings a new opportunity and every season tells a different story</div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="characters">
+            <div class="section-title">
+                <h2>Meet the Characters</h2>
+                <p>Discover the people of Pelican Town</p>
+            </div>
+            <div class="characters-grid" id="characters-grid"></div>
+            <div class="character-info" id="character-info">
+                <p class="info-placeholder">
+                    Select a character to learn more about them.
+                </p>
+            </div>
+        </section>
+        <section class="section" id="map">
+            <div class="section-title">
+                <h2>Explore the valley</h2>
+                <p>Discover the world of Stardew Valley</p>
+            </div>
+            <div class="map-container">
+                <img src="./assets/map.png" alt="world map Stardew Valley">
+            </div>
+        </section>
+    </main>
+
+    <footer id="credits">
+        <div class="footer-content">
+            <img src="./assets/text-logo-nobg.png" alt="no background text logo">
+            <div class="footer-links">
+                <a href="https://store.steampowered.com/app/413150/Stardew_Valley/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Steam Page
+                </a>
+                <a href="https://www.stardewvalley.net/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Official Website
+                </a>
+            </div>
+
+            <div class="credits-text">
+                <p>Game created by ConcernedApe</p>
+                <p>Website created by Jolchuev Timur</p>
+                <div class="socials">
+                    <a href="https://www.instagram.com/tmrj_15?lqvp=MTcyMmJidjVuYTQ4cQ%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+                    <a href="https://t.me/Draqien" target="_blank">Telegram</a>
+                    <a href="https://github.com/draqien" target="_blank">Github</a>
+                </div>
+                <p class="copyright">
+                    This is an unofficial fan-made project.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body> <script type="module" src="js/main.js"></script>
+</html>

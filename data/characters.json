@@ -1,0 +1,63 @@
+
+[
+    {
+        "id": 1,
+        "name": "Sebastian",
+        "role": "Programmer",
+        "birthday": "Winter 10",
+        "home": "Mountain",
+        "description": "Sebastian is a quiet and introverted programmer who lives in his parents' basement. He enjoys computers, motorcycles and spending time alone.",
+        "gifts": ["Frozen Tear", "Obsidian", "Pumpkin Soup"],
+        "image": "assets/characters/sebastian.png"
+    },
+    {
+        "id": 2,
+        "name": "Abigail",
+        "role": "Adventurer",
+        "birthday": "Fall 13",
+        "home": "Pelican Town",
+        "description": "Abigail is an adventurous and curious girl who enjoys exploring, playing video games and discovering unusual things.",
+        "gifts": ["Amethyst", "Pumpkin", "Pufferfish"],
+        "image": "assets/characters/abigail.png"
+    },
+    {
+        "id": 3,
+        "name": "Leah",
+        "role": "Artist",
+        "birthday": "Winter 23",
+        "home": "Cindersap Forest",
+        "description": "Leah is an independent artist who lives in a small cottage in the forest. She loves nature, art and a peaceful lifestyle.",
+        "gifts": ["Goat Cheese", "Salad", "Truffle"],
+        "image": "assets/characters/leah.png"
+    },
+    {
+        "id": 4,
+        "name": "Sam",
+        "role": "Musician",
+        "birthday": "Summer 17",
+        "home": "Pelican Town",
+        "description": "Sam is an energetic young musician who loves playing guitar, skateboarding and spending time with his friends.",
+        "gifts": ["Cactus Fruit", "Maple Bar", "Pizza"],
+        "image": "assets/characters/sam.png"
+    },
+    {
+        "id": 5,
+        "name": "Penny",
+        "role": "Teacher",
+        "birthday": "Fall 2",
+        "home": "Pelican Town",
+        "description": "Penny is a kind and thoughtful person who enjoys reading and teaching the local children.",
+        "gifts": ["Diamond", "Melon", "Poppy"],
+        "image": "assets/characters/penny.png"
+    },
+    {
+        "id": 6,
+        "name": "Harvey",
+        "role": "Doctor",
+        "birthday": "Winter 14",
+        "home": "Pelican Town",
+        "description": "Harvey is the town doctor. He is responsible, caring and passionate about helping other people.",
+        "gifts": ["Coffee", "Pickles", "Truffle Oil"],
+        "image": "assets/characters/harvey.png"
+    }
+]

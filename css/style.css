@@ -1,0 +1,326 @@
+@font-face {
+    font-family: 'Custom';
+    src: url(../font/stardew-valley.otf);
+}
+
+:root {
+    --forest: #263D32;
+    --sage: #496B4D;
+    --cream: #F4EBD8;
+    --beige: #E7D5B5;
+    --wood: #A96F45;
+    --gold: #D5A64A;
+    --terracotta: #B96F65;
+    --text-primary: #493D32;
+    --text-secondary: #857967;
+    --text-light: #FFFDF7;
+    --grass-light: #A9B982;
+    --grass-dark: #526B45;
+    --sky: #9BBCC2;
+    --sky-light: #C6DADD;
+    --background: #F4EBD8;
+    --surface: #FFFDF7;
+    --surface-secondary: #E7D5B5;
+    --border: #D6C5A7;
+    --shadow: rgba(38, 61, 50, 0.15);
+    --overlay: rgba(20, 30, 24, 0.65);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100hv;
+    background-color: var(--background);
+    border-bottom: 3.5px solid var(--wood);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.mnlogo {
+    width: 85px;
+    padding-top: 5px;
+    margin: 0 35px;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+ul a {
+    font-family: 'Custom';
+    color: var(--text-primary);
+    font-size: 27px;
+    letter-spacing: 2px;
+    transition: 0.25s;
+}
+
+.menu a:hover {
+    color: var(--wood);
+    transform: scale(1.07);
+}
+
+.play_button {
+    padding: 14px 34px;
+    font-size: 24px;
+    font-family: 'Custom';
+    letter-spacing: 2px;
+    border-radius: 12px;
+    border: none;
+    margin: 0 30px;
+    background-color: var(--text-primary);
+    color: var(--text-light);
+    transition: 0.25s;
+}
+
+.play_button:hover {
+    background-color: var(--gold);
+    color: var(--forest);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 8px;
+    background: var(--beige);
+    border: 3px solid var(--wood);
+    border-radius: 7px;
+    cursor: pointer;
+    box-shadow: 0 3px 0 #795033;
+    transition: 0.2s;
+}
+
+.burger-icon {
+    display: block;
+    width: 30px;
+    height: 30px;
+    image-rendering: pixelated;
+    transition: transform 0.3s ease;
+}
+
+.menu-toggle:hover {
+    background: var(--cream);
+    transform: translateY(-2px);
+}
+
+.main {
+    position: relative;
+    background-image: url('../assets/mainbg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 800px;
+    padding: 20px 30px 65px;
+}
+
+.txtlogo img {
+    width: 500px;
+    margin: 20px 0;
+}
+
+.txtlogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0 25px;
+    position: relative;
+}
+
+.logobtn {
+    background: none;
+    border: none;
+    animation: logoFloat 3s ease-in-out infinite;
+    transition: filter 0.3s;
+}
+
+.logobtn img {
+    display: block;
+    width: clamp(260px, 42vw, 500px);
+    filter: drop-shadow(0 8px 5px rgba(0, 0, 0, 0.3));
+}
+
+.logobtn:hover {
+    filter: brightness(1.12);
+}
+
+@keyframes logoFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.main_info {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    max-width: 1320px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 15px;
+    gap: 30px;
+    background-color: var(--surface-secondary);
+    border: 5px solid var(--wood);
+    border-top-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+    box-shadow: 0 10px 25px var(--shadow);
+}
+
+.main_info iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 3px solid var(--text-primary);
+    border-radius: 3px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+}
+
+.main_info_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+.main_info_text h2 {
+    font-size: 42px;
+    font-family: 'Custom';
+    color: var(--text-primary);
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-shadow: 0 4px 6px var(--wood);
+}
+
+.main_text {
+    font-family: 'Custom';
+    font-size: 26px;
+    line-height: 1.8;
+    color: var(--text-primary);
+}
+
+.section {
+    padding: 100px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-family: 'Custom', sans-serif;
+    font-size: clamp(36px, 5vw, 55px);
+    letter-spacing: 3px;
+    color: var(--forest);
+}
+
+.section-title p {
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    color: var(--text-secondary);
+}
+
+.map-section {
+    background-color: var(--beige);
+}
+
+.map-container {
+    position: relative;
+    max-width: 950px;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.5));
+}
+
+.map-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: var(--forest);
+    color: var(--text-light);
+    padding: 20px 25px;
+    text-align: center;
+    border-top: 8px solid var(--wood);
+}
+
+footer img {
+    width: 250px;
+    filter: drop-shadow(0 2px 4px rgba(12, 12, 12, 0.5));
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: var(--gold);
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: var(--text-light);
+}
+
+.credits-text {
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--beige);
+    line-height: 1.8;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    opacity: 0.8;
+}
+
+.socials a {
+    color: var(--beige);
+    transition: 0.25s;
+}
+
+.socials a:hover {
+    color: var(--text-light);
+    transform: scale(1.05);
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 10px;
+    opacity: 0.7;
+}
