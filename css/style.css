@@ -5,25 +5,16 @@
 
 :root {
     --forest: #263D32;
-    --sage: #496B4D;
     --cream: #F4EBD8;
     --beige: #E7D5B5;
     --wood: #A96F45;
     --gold: #D5A64A;
-    --terracotta: #B96F65;
     --text-primary: #493D32;
     --text-secondary: #857967;
     --text-light: #FFFDF7;
-    --grass-light: #A9B982;
-    --grass-dark: #526B45;
-    --sky: #9BBCC2;
-    --sky-light: #C6DADD;
     --background: #F4EBD8;
-    --surface: #FFFDF7;
-    --surface-secondary: #E7D5B5;
-    --border: #D6C5A7;
+    --surface: #E7D5B5;
     --shadow: rgba(38, 61, 50, 0.15);
-    --overlay: rgba(20, 30, 24, 0.65);
 }
 
 * {
@@ -183,7 +174,7 @@ ul a {
     margin: 30px auto;
     padding: 15px;
     gap: 30px;
-    background-color: var(--surface-secondary);
+    background-color: var(--surface);
     border: 5px solid var(--wood);
     border-top-left-radius: 14px;
     border-bottom-right-radius: 14px;
